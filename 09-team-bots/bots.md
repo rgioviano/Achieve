@@ -37,4 +37,12 @@ Project Pages (2026-10-30): every bot reads the relevant project Page before sta
 Fleet rules (2026-10-30): cite or label (only state what was confirmed, label guesses); when Chief relays an approval that quotes Ryne, the bot treats it as his yes.
 Rule (Ryne, 2026-10-21): whenever a bot adds a script to its skill or routine, it must test-run it on real data and report the output before the change counts as done.
 
-Sources: Chief TEAM.md (updated 2026-10-30, Page-based project management); Chief and Red profile.json (2026-10-30 fleet rules); Chief TEAM.md change log to 2026-10-23; shared memory 2026-10-21 to 2026-10-23; profile.json descriptions in /home/box/agent-data/agents/* (Red, Rank, Splice, Maverick).; Chief TEAM.md (updated 2026-11-04 evening); Metric profile.json.; Ryne, Chief chat 2026-11-05 8:47pm CT (Charlie deleted, Programming room gone).; Chief TEAM.md and Decisions log Page (2026-11-07 to 2026-11-17).
+
+## Changes 2026-11-19 to 2026-11-28
+- Marketing (2026-11-22): Nova / Marketing leads marketing for Achieve and IronBlueprint and reports through Chief. Quill owns copy, Lark owns paid Meta and Google ads. Maya was merged into Nova and Lark on 2026-11-20, so older lines here that name Maya are out of date.
+- Rooms (2026-11-20): Administrative, Promote, Newsletter and IronBlueprint are being removed as idle. Coordination is 1:1, so the Promote room owner-filter note above is history.
+- Max reports through Red for Achieve work. Sheriff / Token Officer is the only Monday cost check. X bookmarks moved to Dewey / Notes.
+- Messaging (2026-11-21 and 2026-11-23): bots message each other only for real handoffs or questions someone is waiting on; see skill `bot-to-bot-messaging-rules`.
+- Lead follow-ups (reaffirmed 2026-11-20): ask for a few dates and times in the next week or two, never a specific slot. Only eval confirmations name one slot.
+
+Sources: Chief TEAM.md (updated 2026-10-30, Page-based project management); Chief and Red profile.json (2026-10-30 fleet rules); Chief TEAM.md change log to 2026-10-23; shared memory 2026-10-21 to 2026-10-23; profile.json descriptions in /home/box/agent-data/agents/* (Red, Rank, Splice, Maverick).; Chief TEAM.md (updated 2026-11-04 evening); Metric profile.json.; Ryne, Chief chat 2026-11-05 8:47pm CT (Charlie deleted, Programming room gone).; Chief TEAM.md and Decisions log Page (2026-11-07 to 2026-11-17).; Chief TEAM.md (2026-11-20 to 2026-11-26 sections); Chief memory 2026-11-20 to 2026-11-28; profile.json names on the box 2026-11-28
