@@ -1,5 +1,10 @@
 # Decisions log (newest first)
 
+- 2026-11-25: Before instructing any bot, Chief checks Ryne's saved rules and memory for conflicts first. Lesson: a relayed eval-slot rule broke the 2026-11-08 rule that lead follow-ups ask for a few dates and times in the next week or two, never specific slots. The weekly brain repo update now syncs and merges on schedule. (Ryne, dr eggbot v2 checkup; Chief TEAM.md)
+- 2026-11-23: Bot-to-bot messaging rules: no wakes to acknowledge, FYI, CC or report status; checkups need no replies; batch revisions; scheduled reports go to files; long write-ups go in a file; one message per decision. (Ryne, Sheriff / Token Officer chat; skill `bot-to-bot-messaging-rules`)
+- 2026-11-22: Nova / Marketing is the marketing lead for Achieve and IronBlueprint and reports through Chief. It sends copy to Quill and ad builds to Lark and reviews their work. Publishing and spending still need Ryne's yes. (Ryne, Chief chat)
+- 2026-11-21: Usage cuts for the $100/mo plan: bots message each other only for a real handoff or a question someone is waiting on; Sheriff / Token Officer ranks usage and proposes cuts, each approved by Ryne; chats stay short. (Ryne, dr eggbot v2 chat and Chief chat)
+- 2026-11-20: Maya merged into Nova and Lark; Alfred folded into dr eggbot v2; the old Dr. Eggbot retired; Sheriff / Token Officer is the only Monday cost check; the Administrative, Promote, Newsletter and IronBlueprint rooms are removed as idle and coordination is 1:1. The lead follow-up rule was reaffirmed: ask for a few dates and times, never a specific slot; only eval confirmations name one slot. (Ryne, dr eggbot v2 chat and Chief chat)
 - 2026-11-17: Numa is retired. "We are done w/ Numa, only reference Quo going forward." Shared skills switched from Numa to Quo; `check-numa-inbox-read-only` deleted. (Ryne, Chief chat t213u and t216u)
 - 2026-11-17: Memory process: save rules, not stories (one dated sentence, the older note deleted in the same step); a weekly Decisions log Page; a Monday tidy-up that only proposes deletes and merges. (Ryne, Chief chat t218u)
 - 2026-11-14: Tally sends every new Achieve signup to Red the same day for the Asana program tasks and eval results; Penny passes any signup she sees to Tally (leads RULES 37). (Ryne, Chief TEAM.md)
@@ -63,4 +68,4 @@
 - Cancellations: does the "one courtesy pass" from the 2026-09-11 note and the `achieve-policies` skill still apply under the 2026-10-26 rule?
 - Account changes: is the 3-day processing time separate from the 5 days' notice to stop a debit in the `achieve-policies` skill, or does it replace it?
 
-Sources: Chief TEAM.md change log (2026-10-17 to 2026-10-23); shared memory 2026-10-14 to 2026-10-23; achieve-offers/2026-10-07-monthly-lead-plan.md section 7; Atlas (now Red), Maya, Max memory profile.md; Chief chat 2026-10-17.
+Sources: Chief TEAM.md change log (2026-10-17 to 2026-10-23); shared memory 2026-10-14 to 2026-10-23; achieve-offers/2026-10-07-monthly-lead-plan.md section 7; Atlas (now Red), Maya, Max memory profile.md; Chief chat 2026-10-17.; Chief TEAM.md (2026-11-20 to 2026-11-26 sections); Chief memory 2026-11-20 to 2026-11-28; profile.json names on the box 2026-11-28
